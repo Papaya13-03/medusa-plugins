@@ -46,7 +46,7 @@
   "scripts": {
     "build": "medusa plugin:build",
     "dev": "medusa plugin:develop",
-    "prepare": "cross-env NODE_ENV=production yarn run build",
+    "prepare": "cross-env NODE_ENV=production medusa plugin:build",
     "link:watch": "medusa plugin:publish && medusa plugin:develop",
     "watch": "medusa plugin:develop"
   },
@@ -104,6 +104,5 @@
   },
   "engines": {
     "node": ">=20"
-  },
-  "packageManager": "yarn@3.2.1"
+  }
 }
