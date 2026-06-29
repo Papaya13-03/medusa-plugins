@@ -1,0 +1,102 @@
+{
+  "name": "@zjedene-medusa/loyalty-plugin",
+  "version": "2.16.2",
+  "description": "Medusa Plugin: Loyalty - Gift Cards",
+  "author": "Medusa (https://medusajs.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/medusajs/medusa",
+    "directory": "packages/plugins/loyalty"
+  },
+  "files": [
+    ".medusa/server"
+  ],
+  "exports": {
+    "./package.json": "./package.json",
+    "./modules/loyalty/*": "./.medusa/server/src/modules/loyalty/index.js",
+    "./.medusa/server/src/modules/loyalty": "./.medusa/server/src/modules/loyalty/index.js",
+    "./.medusa/server/src/modules/store-credit": "./.medusa/server/src/modules/store-credit/index.js",
+    "./.medusa/server/src/*": "./.medusa/server/src/**/*.js",
+    "./workflows": {
+      "import": "./.medusa/server/src/workflows/index.js",
+      "types": "./.medusa/server/src/workflows/index.d.ts",
+      "require": "./.medusa/server/src/workflows/index.js"
+    },
+    "./types": {
+      "import": "./.medusa/server/src/types/index.js",
+      "types": "./.medusa/server/src/types/index.d.ts",
+      "require": "./.medusa/server/src/types/index.js"
+    },
+    "./admin": {
+      "import": "./.medusa/server/src/admin/index.mjs",
+      "require": "./.medusa/server/src/admin/index.js",
+      "default": "./.medusa/server/src/admin/index.js"
+    }
+  },
+  "keywords": [
+    "sqlite",
+    "postgres",
+    "typescript",
+    "ecommerce",
+    "headless",
+    "medusa",
+    "plugin"
+  ],
+  "devDependencies": {
+    "@swc/core": "1.5.7",
+    "@types/node": "^20.0.0",
+    "@zjedene-medusa/admin-sdk": "2.16.1",
+    "@zjedene-medusa/cli": "2.16.1",
+    "@zjedene-medusa/framework": "2.16.1",
+    "@zjedene-medusa/icons": "2.16.1",
+    "@zjedene-medusa/test-utils": "2.16.1",
+    "@zjedene-medusa/types": "2.16.1",
+    "@zjedene-medusa/ui": "4.1.16",
+    "@zjedene-medusa/ui-preset": "2.16.1",
+    "cross-env": "^7.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  },
+  "peerDependencies": {
+    "@zjedene-medusa/admin-sdk": "2.16.1",
+    "@zjedene-medusa/cli": "2.16.1",
+    "@zjedene-medusa/framework": "2.16.1",
+    "@zjedene-medusa/icons": "2.16.1",
+    "@zjedene-medusa/test-utils": "2.16.1",
+    "@zjedene-medusa/ui": "4.1.16",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "6.30.3"
+  },
+  "peerDependenciesMeta": {
+    "@zjedene-medusa/admin-sdk": {
+      "optional": true
+    },
+    "@zjedene-medusa/cli": {
+      "optional": true
+    },
+    "@zjedene-medusa/icons": {
+      "optional": true
+    },
+    "@zjedene-medusa/test-utils": {
+      "optional": true
+    },
+    "@zjedene-medusa/ui": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "react-router-dom": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "yarn@3.2.1"
+}
